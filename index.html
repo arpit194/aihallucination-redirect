@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="google-adsense-account" content="ca-pub-9898936593296997" />
+    <title>AI Hallucination — Redirecting…</title>
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+      :root {
+        --acid:       #b5f23d;
+        --acid-dim:   rgba(181, 242, 61, 0.15);
+        --acid-glow:  rgba(181, 242, 61, 0.35);
+        --ink:        #0d0f14;
+        --ink-soft:   #13161d;
+        --ink-mid:    #1a1d26;
+        --off-white:  #f0ede8;
+        --muted:      oklch(0.55 0.015 260);
+        --border:     oklch(0.22 0.02 260);
+        --font-sans:  'Space Grotesk', system-ui, sans-serif;
+        --font-mono:  'JetBrains Mono', monospace;
+      }
+
+      html, body {
+        height: 100%;
+        background: var(--ink);
+        color: var(--off-white);
+        font-family: var(--font-sans);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        min-height: 100svh;
+        padding: 24px;
+        overflow: hidden;
+      }
+
+      /* Subtle grid background */
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background-image:
+          linear-gradient(var(--border) 1px, transparent 1px),
+          linear-gradient(90deg, var(--border) 1px, transparent 1px);
+        background-size: 48px 48px;
+        opacity: 0.4;
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      /* Acid glow blob */
+      body::after {
+        content: '';
+        position: fixed;
+        top: -20%;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 600px;
+        height: 400px;
+        background: radial-gradient(ellipse at center, var(--acid-glow) 0%, transparent 70%);
+        pointer-events: none;
+        z-index: 0;
+      }
+
+      .card {
+        position: relative;
+        z-index: 1;
+        background: var(--ink-soft);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 48px 56px;
+        max-width: 520px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 0 0 1px rgba(181, 242, 61, 0.06), 0 24px 64px rgba(0, 0, 0, 0.5);
+      }
+
+      .badge {
+        display: inline-flex;
+        align-items: center;
+        font-family: var(--font-mono);
+        font-size: 11px;
+        font-weight: 500;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--acid);
+        background: var(--acid-dim);
+        border: 1px solid rgba(181, 242, 61, 0.3);
+        border-radius: 100px;
+        padding: 4px 12px;
+        margin-bottom: 28px;
+      }
+
+h1 {
+        font-size: clamp(28px, 5vw, 38px);
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        line-height: 1.1;
+        color: var(--off-white);
+        margin-bottom: 12px;
+      }
+
+      h1 span {
+        color: var(--acid);
+      }
+
+      .subtitle {
+        font-size: 15px;
+        color: var(--muted);
+        line-height: 1.6;
+        margin-bottom: 32px;
+      }
+
+.btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        background: var(--acid);
+        color: #0d0f14;
+        font-family: var(--font-sans);
+        font-size: 14px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        border: none;
+        border-radius: 8px;
+        padding: 10px 20px;
+        cursor: pointer;
+        text-decoration: none;
+        transition: opacity 0.15s, transform 0.15s;
+      }
+
+      .btn:hover {
+        opacity: 0.88;
+        transform: translateY(-1px);
+      }
+
+      .btn svg {
+        width: 14px;
+        height: 14px;
+        flex-shrink: 0;
+      }
+
+      .domain {
+        margin-top: 24px;
+        font-family: var(--font-mono);
+        font-size: 12px;
+        color: var(--muted);
+        opacity: 0.6;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card">
+      <div class="badge">AI Hallucination</div>
+      <h1>AI <span>Hallucination</span></h1>
+      <p class="subtitle">Track, share, and learn from real AI mistakes.</p>
+      <a class="btn" href="https://dev.aihallucination.in">
+        Go now
+        <svg viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M1 7h12M8 2l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+      <p class="domain">dev.aihallucination.in</p>
+    </div>
+
+  </body>
+</html>
